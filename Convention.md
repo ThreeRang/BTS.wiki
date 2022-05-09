@@ -20,6 +20,8 @@ Welcome to the BTS wiki!
 ## 2. 커밋 규칙
 - ex. [feat] 이슈 컴포넌트 추가
   - 다다음줄 세부내용
+![image](https://user-images.githubusercontent.com/26919446/167406738-eacb291d-1296-4619-96cd-bf1d49f01049.png)
+
 - 말머리
   - feat: 새로운 기능 추가
   - refactor: 코드 리팩토링
